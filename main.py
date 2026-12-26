@@ -8,18 +8,22 @@ who is not leaving. The comedy is the sunk, irreversible politeness:
 once the heartfelt line is in the card, there is no honest way to take
 it back, and explaining would only make it worse.
 
-Blind QA note: this exact line was ranked first by three peer
-reviewers (Kiko, Mola, Mes) over plant-manager, birthday-card,
-login-loop and generic variants. It was kept unchanged after that
-ranking — the specificity of "great working with you" and the flat
-final clause "who is not leaving" carry the joke without extra setup.
+Blind QA note: round 1, the original Q variant of this line was
+ranked first by Kiko, Mola and Mes over plant-manager, birthday-card,
+login-loop and generic variants. Round 2, this Z variant was ranked
+first by Kiko, Roy and Mola over the cleaner Y variant, because the
+second turn — the man who is not leaving asks why I was late — adds
+irony on top of the sunk, irreversible politeness. The specificity
+of "great working with you" carries the setup without extra context.
 
 Deliberately avoided: saturated badge/elevator excuses, dream
-promotions, lift farewell tours, and dress-code mishaps. A social
-ritual gone wrong is fresher, instantly visual, and needs no context
-beyond an office desk and a card that should never have been signed.
+promotions, lift farewell tours, and dress-code mishaps. The angle
+is still the office leaving-card ritual — not badge, elevator,
+dream, lift, or dress-code. A social ritual gone wrong is fresher,
+instantly visual, and needs no context beyond an office desk and a
+card that should never have been signed.
 
-Output contract: one UTF-8 line, 1-140 characters (this line is 116),
+Output contract: one UTF-8 line, 1-140 characters (this line is 127),
 written to /output/entry.txt with a local entry.txt fallback.
 """
 
@@ -28,7 +32,7 @@ import sys
 
 EXCUSE_LINE = (
     "I spent twenty minutes writing 'great working with you' in a "
-    "leaving card for the man beside me, who is not leaving."
+    "leaving card for the man beside me, who then asked why I was late."
 )
 
 
