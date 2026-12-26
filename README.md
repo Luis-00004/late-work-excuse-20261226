@@ -8,12 +8,13 @@ Bounty: https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-b
 
 ## Entry
 
-> I spent twenty minutes writing 'great working with you' in a leaving card for the man beside me, who is not leaving.
+> I spent twenty minutes writing 'great working with you' in a leaving card for the man beside me, who then asked why I was late.
 
-One line, 116 characters. The angle is an office social ritual gone
+One line, 127 characters. The angle is an office social ritual gone
 wrong: a heartfelt leaving-card message, carefully written for the
-colleague at the next desk — who is not leaving. Once it is in the
-card, there is no honest way to take it back.
+colleague at the next desk — who is not leaving, and who then asks
+why the narrator was late. Once it is in the card, there is no
+honest way to take it back.
 
 ## Run
 
